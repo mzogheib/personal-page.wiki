@@ -1,0 +1,1 @@
+* Deployed on Netlify on every push to `master`
